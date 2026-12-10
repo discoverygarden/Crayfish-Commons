@@ -7,7 +7,7 @@ use Islandora\Crayfish\Commons\CmdExecuteService;
 class CmdExecuteServiceTest extends AbstractCrayfishCommonsTestCase
 {
 
-    public function dataProviderWithResource()
+    public static function dataProviderWithResource()
     {
         return [
             'test as string' => [
@@ -52,7 +52,7 @@ class CmdExecuteServiceTest extends AbstractCrayfishCommonsTestCase
         $callback();
     }
 
-    public function dataProviderWithoutResource()
+    public static function dataProviderWithoutResource()
     {
         return [
           'test as string' => [
