@@ -8,20 +8,19 @@
     },
     "require": {
         "islandora/chullo": "^2.0",
-        "psr/log": "^1.0.1",
-        "namshi/jose": "^7.2",
-        "symfony/monolog-bundle": "^3.4",
-        "symfony/http-foundation": "5.4.*",
-        "symfony/config": "5.4.*",
-        "symfony/dependency-injection": "5.4.*",
-        "symfony/event-dispatcher": "5.4.*"
+        "psr/log": "^1.0.1 || ^2.0 || ^3.0",
+        "symfony/monolog-bundle": "^3.10",
+        "symfony/http-foundation": "7.4.*",
+        "symfony/config": "7.4.*",
+        "symfony/dependency-injection": "7.4.*",
+        "symfony/event-dispatcher": "7.4.*",
+        "php": ">=8.2"
     },
     "require-dev": {
-        "phpspec/prophecy-phpunit": "^2.0",
-        "sebastian/phpcpd": "^6.0",
-        "squizlabs/php_codesniffer": "^3.0",
+        "phpunit/phpunit": "^11.5",
         "mikey179/vfsstream": "^1.6",
-        "symfony/phpunit-bridge": "5.4.*"
+        "squizlabs/php_codesniffer": "^3.0",
+        "phpspec/prophecy-phpunit": "^2.3"
     },
     "autoload": {
         "psr-4": {
@@ -44,7 +43,7 @@
     "extra": {
         "symfony": {
             "allow-contrib": false,
-            "require": "5.4.*"
+            "require": "7.4.*"
         }
     },
     "license": "MIT",
